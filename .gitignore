@@ -1,0 +1,22 @@
+# Archivos comprimidos y respaldos temporales
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.sql
+
+# Logs y archivos del sistema
+*.log
+.DS_Store
+Thumbs.db
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencias locales (si se agregan en el futuro)
+vendor/
+.env
